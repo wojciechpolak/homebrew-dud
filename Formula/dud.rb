@@ -8,8 +8,8 @@
 class Dud < Formula
   desc "Discreet upload / download over dead drops, peers and optical"
   homepage "https://github.com/wojciechpolak/dud"
-  url "https://github.com/wojciechpolak/dud/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "13c4b3341d11cafec16a032186fa6aebce431d2fb144ddccb7d52aeaa5f59015"
+  url "https://github.com/wojciechpolak/dud/archive/refs/tags/v3.0.1.tar.gz"
+  sha256 "9787f3dc287b8a2041493b03b0d8b9f4b59d535229369c4ac258d4ed0dcd98ce"
   license "MIT"
 
   depends_on "go" => :build
